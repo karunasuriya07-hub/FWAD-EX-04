@@ -99,6 +99,7 @@ index.html
 </html>
 
 urls.py
+
 from django.contrib import admin
 from django.urls import path
 from timetable import views
@@ -109,6 +110,7 @@ urlpatterns = [
 ]
 
 view.py
+
 from django.shortcuts import render
 from django.conf import settings
 from django.http import HttpResponse

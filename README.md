@@ -31,7 +31,7 @@ Execute the program using runserver command.
 '''
 
 index.html
-
+'''
 <!DOCTYPE html>
 <html>
     <head>
@@ -99,6 +99,7 @@ index.html
     </table>
     </body>
 </html>
+'''
 
 urls.py
 

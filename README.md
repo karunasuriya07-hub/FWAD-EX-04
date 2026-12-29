@@ -28,10 +28,9 @@ STEP 6
 Execute the program using runserver command.
 
 # PROGRAM
-'''
 
 index.html
-'''
+```
 <!DOCTYPE html>
 <html>
     <head>
@@ -99,10 +98,10 @@ index.html
     </table>
     </body>
 </html>
-'''
+```
 
 urls.py
-
+```
 from django.contrib import admin
 from django.urls import path
 from timetable import views
@@ -123,7 +122,7 @@ def home(request):
     file_path = Path(settings.BASE_DIR) / 'timetable' / 'static' / 'index.html'
     return HttpResponse(file_path.read_text(encoding='utf-8'))
 
-'''
+```
 
 # OUTPUT
 ![alt text](<FWAD EXP-4 OUTPUT-1.png>)
